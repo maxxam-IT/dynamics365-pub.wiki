@@ -14,4 +14,19 @@ Install the Maxxam managed solution and get instant access to hundreds of the mo
 used open source icons from [Bootstrap](https://icons.getbootstrap.com/) and 
 [Font Awesome](https://github.com/FortAwesome/Font-Awesome). 
 
-Save time by downloading and installing the managed solution from GitHub or get the NuGet feed.
+Save time by downloading and installing the managed solution from GitHub or from NuGet.
+
+## Maxxam PCF Controls
+
+**Need something more than just a plain text box or list on your forms?**
+
+Install the Maxxam managed solution and get access to some of our most popular PCF controls.
+
+**Want to display a message above a form section?**
+- Use our custom form label and static content control.
+
+**Need to validate a phone number and want to use your own click-to-dial code?**
+-  Use the phone number control.
+
+Or maybe you just need a visual indicator to show the form status. Get these and more by
+downloading and installing the managed solution from GitHub or from NuGet.
