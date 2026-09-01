@@ -5,6 +5,8 @@ components.
 
 ## Bootstrap Licence
 
+![thumbnails-bootstrap](/.attachments/thumbnails-bootstrap.png)
+
 The MIT License (MIT)
 
 Copyright (c) 2019-2024 The Bootstrap Authors
@@ -28,6 +30,8 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ## Font Awesome Licence
+
+![thumbnails-fontawesome](/.attachments/thumbnails-fontawesome.png)
 
 The Font Awesome Free download is licensed under a Creative Commons
 Attribution 4.0 International License and applies to all icons packaged
