@@ -5,7 +5,7 @@ components.
 
 ## Bootstrap Licence
 
-<img src="./.attachments/thumbnails-bootstrap.png" width="768px" />
+<img src="./.attachments/thumbnails-bootstrap.png" width="400px" />
 
 The MIT License (MIT)
 
@@ -31,7 +31,7 @@ THE SOFTWARE.
 
 ## Font Awesome Licence
 
-<img src="./.attachments/thumbnails-fontawesome.png" width="768px" />
+<img src="./.attachments/thumbnails-fontawesome.png" width="400px" />
 
 The Font Awesome Free download is licensed under a Creative Commons
 Attribution 4.0 International License and applies to all icons packaged
