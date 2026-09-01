@@ -6,6 +6,11 @@ that's been tested, refined, and is supported in real-world implementations.
 
 Focus on building your apps and business processes, not the foundations.
 
+**Get the solutions**
+
+<a href="https://github.com/maxxam-IT/dynamics365-pub/releases" style="padding:1rem 2rem;border:1px solid #222;background-color:#444"><strong>GitHub</strong></a>
+
+
 ## Maxxam Icon Pack
 
 **Tired of uploading the same generic icons or trying to find the right SVG for a button?**
@@ -15,6 +20,12 @@ used open source icons from [Bootstrap](https://icons.getbootstrap.com/) and
 [Font Awesome](https://github.com/FortAwesome/Font-Awesome). 
 
 Save time by downloading and installing the managed solution from GitHub or from NuGet.
+
+### Bootstrap
+<img src="./.attachments/thumbnails-bootstrap.png" width="800px" />
+
+### Font Awesome
+<img src="./.attachments/thumbnails-fontawesome.png" width="800px" />
 
 ## Maxxam PCF Controls
 

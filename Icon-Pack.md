@@ -3,9 +3,13 @@ a selection of Bootstrap and Font Awesome icons. The recognisabel icons make it
 easier to standardize the Dynamics 365 UI across apps, forms, dashboards, and custom 
 components.
 
+**Get the solutions**
+
+<a href="https://github.com/maxxam-IT/dynamics365-pub/releases" style="padding:1rem 2rem;border:1px solid #222;background-color:#444"><strong>GitHub</strong></a>
+
 ## Bootstrap Licence
 
-<img src="./.attachments/thumbnails-bootstrap.png" width="400px" />
+<img src="./.attachments/thumbnails-bootstrap.png" width="800px" />
 
 The MIT License (MIT)
 
@@ -31,7 +35,7 @@ THE SOFTWARE.
 
 ## Font Awesome Licence
 
-<img src="./.attachments/thumbnails-fontawesome.png" width="400px" />
+<img src="./.attachments/thumbnails-fontawesome.png" width="800px" />
 
 The Font Awesome Free download is licensed under a Creative Commons
 Attribution 4.0 International License and applies to all icons packaged
